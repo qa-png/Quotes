@@ -1,0 +1,2798 @@
+{
+  "log": {
+    "version": "1.2",
+    "creator": {
+      "name": "WebInspector",
+      "version": "537.36"
+    },
+    "pages": [],
+    "entries": [
+      {
+        "_connectionId": "7008292",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 140462
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 138168
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 659191
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "d.request",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 944676
+                },
+                {
+                  "functionName": "d.<computed>",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 945109
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 766790
+                },
+                {
+                  "functionName": "Rn",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1063205
+                },
+                {
+                  "functionName": "R",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934315
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934761
+                },
+                {
+                  "functionName": "rl",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 257022
+                },
+                {
+                  "functionName": "Eu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 277243
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 275978
+                },
+                {
+                  "functionName": "wu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 276044
+                },
+                {
+                  "functionName": "lu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 269765
+                },
+                {
+                  "functionName": "Ho",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 210222
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 267161
+                }
+              ]
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "GET",
+          "url": "https://quotes-for-it-api-qa.octallabs.com/v1/supplier/product?page=1&pageSize=10&status=&keyword=&category=&subCategory=&sortKey=createdAt&sortType=desc",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "quotes-for-it-api-qa.octallabs.com"
+            },
+            {
+              "name": ":method",
+              "value": "GET"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/supplier/product?page=1&pageSize=10&status=&keyword=&category=&subCategory=&sortKey=createdAt&sortType=desc"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9"
+            },
+            {
+              "name": "if-none-match",
+              "value": "W/\"2894-VuwQOvX5nBqptx7GATYrUbxZE6E\""
+            },
+            {
+              "name": "origin",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "page",
+              "value": "1"
+            },
+            {
+              "name": "pageSize",
+              "value": "10"
+            },
+            {
+              "name": "status",
+              "value": ""
+            },
+            {
+              "name": "keyword",
+              "value": ""
+            },
+            {
+              "name": "category",
+              "value": ""
+            },
+            {
+              "name": "subCategory",
+              "value": ""
+            },
+            {
+              "name": "sortKey",
+              "value": "createdAt"
+            },
+            {
+              "name": "sortType",
+              "value": "desc"
+            }
+          ],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 304,
+          "statusText": "",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "access-control-expose-headers",
+              "value": "x-access-token"
+            },
+            {
+              "name": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "9717a6b2ac3ab608-LHR"
+            },
+            {
+              "name": "date",
+              "value": "Tue, 19 Aug 2025 06:38:59 GMT"
+            },
+            {
+              "name": "etag",
+              "value": "W/\"2894-VuwQOvX5nBqptx7GATYrUbxZE6E\""
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=622Utb8uJ8WdwhM1dF%2Bg3gwMivT4PoCF4IV6lX7T%2B5qFU76drKtC29%2BJlYAIICSP%2BJ0xxYsnZo96hm%2BNHsFkZOenQxJ56F4arIWrqglE%2BXweABqBqyaZCPEgSHxsGtyRLok%3D\"}]}"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "x-powered-by",
+              "value": "Express"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 10388,
+            "mimeType": "application/json"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": 0,
+          "_transferSize": 437,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "104.21.13.102",
+        "startedDateTime": "2025-08-19T06:40:12.009Z",
+        "time": 1133.4779999451712,
+        "timings": {
+          "blocked": 705.8389999265969,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.6279999999999997,
+          "wait": 420.1689999578595,
+          "receive": 6.842000060714781,
+          "_blocked_queueing": 701.9839999265969,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "7008292",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 140462
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 138168
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 659191
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "d.request",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 944676
+                },
+                {
+                  "functionName": "d.<computed>",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 945109
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 766790
+                },
+                {
+                  "functionName": "Rn",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1063205
+                },
+                {
+                  "functionName": "P",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934995
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934796
+                },
+                {
+                  "functionName": "rl",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 257022
+                },
+                {
+                  "functionName": "Eu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 277243
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 275978
+                },
+                {
+                  "functionName": "wu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 276044
+                },
+                {
+                  "functionName": "lu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 269765
+                },
+                {
+                  "functionName": "Ho",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 210222
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 267161
+                }
+              ]
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "GET",
+          "url": "https://quotes-for-it-api-qa.octallabs.com/v1/admin/sub-category/category-list",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "quotes-for-it-api-qa.octallabs.com"
+            },
+            {
+              "name": ":method",
+              "value": "GET"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/admin/sub-category/category-list"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9"
+            },
+            {
+              "name": "if-none-match",
+              "value": "W/\"dae-0MOaKT07g7prm8pHNzqASb+i1RI\""
+            },
+            {
+              "name": "origin",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 304,
+          "statusText": "",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "access-control-expose-headers",
+              "value": "x-access-token"
+            },
+            {
+              "name": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "9717a6b2bc3bb608-LHR"
+            },
+            {
+              "name": "date",
+              "value": "Tue, 19 Aug 2025 06:38:59 GMT"
+            },
+            {
+              "name": "etag",
+              "value": "W/\"dae-0MOaKT07g7prm8pHNzqASb+i1RI\""
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=pkgcd7I68WENZ6PXRfEwxjk9%2BHit9RogQ0CiXF1Evv77htpZ7oxE5upk31zaO4yOGiU%2BHOH7RhPt4j80c%2B2rxfQF6qooXGr6ZUsAXb42yhm0u6BNTon4NbGSwCJlYKS3y9A%3D\"}]}"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "x-powered-by",
+              "value": "Express"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 3502,
+            "mimeType": "application/json"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": 0,
+          "_transferSize": 429,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "104.21.13.102",
+        "startedDateTime": "2025-08-19T06:40:12.009Z",
+        "time": 1104.9459999194369,
+        "timings": {
+          "blocked": 706.5259999853969,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 1.0420000000000003,
+          "wait": 395.9149999699071,
+          "receive": 1.462999964132905,
+          "_blocked_queueing": 702.6949999853969,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "7008292",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 140462
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 138168
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 659191
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "d.request",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 944676
+                },
+                {
+                  "functionName": "d.<computed>",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 945109
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 766790
+                },
+                {
+                  "functionName": "Rn",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1063205
+                },
+                {
+                  "functionName": "R",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934315
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934761
+                },
+                {
+                  "functionName": "rl",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 257022
+                },
+                {
+                  "functionName": "Eu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 277243
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 273834
+                },
+                {
+                  "functionName": "E",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 827683
+                },
+                {
+                  "functionName": "k",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 828217
+                }
+              ],
+              "parentId": {
+                "id": "21",
+                "debuggerId": "-8912186928817594647.-3880749588864603692"
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "GET",
+          "url": "https://quotes-for-it-api-qa.octallabs.com/v1/supplier/product?page=1&pageSize=10&status=&keyword=&category=&subCategory=&sortKey=createdAt&sortType=desc",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "quotes-for-it-api-qa.octallabs.com"
+            },
+            {
+              "name": ":method",
+              "value": "GET"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/supplier/product?page=1&pageSize=10&status=&keyword=&category=&subCategory=&sortKey=createdAt&sortType=desc"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9"
+            },
+            {
+              "name": "if-none-match",
+              "value": "W/\"2894-VuwQOvX5nBqptx7GATYrUbxZE6E\""
+            },
+            {
+              "name": "origin",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "page",
+              "value": "1"
+            },
+            {
+              "name": "pageSize",
+              "value": "10"
+            },
+            {
+              "name": "status",
+              "value": ""
+            },
+            {
+              "name": "keyword",
+              "value": ""
+            },
+            {
+              "name": "category",
+              "value": ""
+            },
+            {
+              "name": "subCategory",
+              "value": ""
+            },
+            {
+              "name": "sortKey",
+              "value": "createdAt"
+            },
+            {
+              "name": "sortType",
+              "value": "desc"
+            }
+          ],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 304,
+          "statusText": "",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "access-control-expose-headers",
+              "value": "x-access-token"
+            },
+            {
+              "name": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "9717a6b55c56b608-LHR"
+            },
+            {
+              "name": "date",
+              "value": "Tue, 19 Aug 2025 06:38:59 GMT"
+            },
+            {
+              "name": "etag",
+              "value": "W/\"2894-VuwQOvX5nBqptx7GATYrUbxZE6E\""
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=f6qgR8NzZKhsBSbwooOQv1UsrlUVsA2oM1fwYlQ5y5rq4ZrxbCbETg0Uo6bB5nzxjrONl%2FCx5Ndb94h37HmpfmxeT4K7S5HScPgVKPrq1BTJKuh2TaSybiHCeMm05H4GvCI%3D\"}]}"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "x-powered-by",
+              "value": "Express"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 10388,
+            "mimeType": "application/json"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": 0,
+          "_transferSize": 428,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "104.21.13.102",
+        "startedDateTime": "2025-08-19T06:40:12.531Z",
+        "time": 1004.8080000560731,
+        "timings": {
+          "blocked": 613.0879999845029,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.3719999999999857,
+          "wait": 390.14199996888635,
+          "receive": 1.2060001026839018,
+          "_blocked_queueing": 477.8599999845028,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "7008292",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 140462
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 138168
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 659191
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "d.request",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 944676
+                },
+                {
+                  "functionName": "d.<computed>",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 945109
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 766790
+                },
+                {
+                  "functionName": "Rn",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1063205
+                },
+                {
+                  "functionName": "ee",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 2021357
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 2021912
+                },
+                {
+                  "functionName": "rl",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 257022
+                },
+                {
+                  "functionName": "Eu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 277243
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 275978
+                },
+                {
+                  "functionName": "wu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 276044
+                },
+                {
+                  "functionName": "lu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 269765
+                },
+                {
+                  "functionName": "Ho",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 210222
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 267161
+                }
+              ]
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "GET",
+          "url": "https://quotes-for-it-api-qa.octallabs.com/v1/admin/country-list",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "quotes-for-it-api-qa.octallabs.com"
+            },
+            {
+              "name": ":method",
+              "value": "GET"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/admin/country-list"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9"
+            },
+            {
+              "name": "if-none-match",
+              "value": "W/\"1cb-TS/zvbMrsyfGniob9fHGkwZQNTg\""
+            },
+            {
+              "name": "origin",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 304,
+          "statusText": "",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "access-control-expose-headers",
+              "value": "x-access-token"
+            },
+            {
+              "name": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "9717a6f97f6cb608-LHR"
+            },
+            {
+              "name": "date",
+              "value": "Tue, 19 Aug 2025 06:39:10 GMT"
+            },
+            {
+              "name": "etag",
+              "value": "W/\"1cb-TS/zvbMrsyfGniob9fHGkwZQNTg\""
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=sc%2F3moMdblY5dUMZizhpkBM1R0TE8Q13k2oAhY8q2yUQSkmfPZXR9U6UK7YkPSXMSEIDqgNoq8rc6qWgdULvSW87dR5b5b0sAagDji%2Bq2qCueUNFTjtQAynKOhH3vYO%2FYOc%3D\"}]}"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "x-powered-by",
+              "value": "Express"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 459,
+            "mimeType": "application/json"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": 0,
+          "_transferSize": 430,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "104.21.13.102",
+        "startedDateTime": "2025-08-19T06:40:23.726Z",
+        "time": 721.0819999454543,
+        "timings": {
+          "blocked": 318.04599995037916,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.36900000000000066,
+          "wait": 398.33599996224046,
+          "receive": 4.331000032834709,
+          "_blocked_queueing": 310.71999995037913,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "7008292",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 140462
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 138168
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 659191
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "d.request",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 944676
+                },
+                {
+                  "functionName": "d.<computed>",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 945109
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 766790
+                },
+                {
+                  "functionName": "Rn",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1063205
+                },
+                {
+                  "functionName": "te",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 2021691
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 2021917
+                },
+                {
+                  "functionName": "rl",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 257022
+                },
+                {
+                  "functionName": "Eu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 277243
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 275978
+                },
+                {
+                  "functionName": "wu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 276044
+                },
+                {
+                  "functionName": "lu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 269765
+                },
+                {
+                  "functionName": "Ho",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 210222
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 267161
+                }
+              ]
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "GET",
+          "url": "https://quotes-for-it-api-qa.octallabs.com/v1/supplier/product/details/6735f1d6e01569dd097f55b8",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "quotes-for-it-api-qa.octallabs.com"
+            },
+            {
+              "name": ":method",
+              "value": "GET"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/supplier/product/details/6735f1d6e01569dd097f55b8"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9"
+            },
+            {
+              "name": "if-none-match",
+              "value": "W/\"5c0-4FaNl6BsqgJePGRuWd2bWAjY5sM\""
+            },
+            {
+              "name": "origin",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "access-control-expose-headers",
+              "value": "x-access-token"
+            },
+            {
+              "name": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "9717a6f97f6bb608-LHR"
+            },
+            {
+              "name": "content-encoding",
+              "value": "zstd"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "date",
+              "value": "Tue, 19 Aug 2025 06:39:10 GMT"
+            },
+            {
+              "name": "etag",
+              "value": "W/\"e82-0H3ox18sfDv+msrHwKkeAQRwzEU\""
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=kpPq5nJlw6I3Ws2d63o9fxFtryUeY7RNd9CvSThud9XiMGJgQaji%2FMqbKNSucHRUfAfNCwaDWvo728SBTVDzNEeEeWjQ7M5DXp%2BuaChk6nSu1j33WQSOoMzpFUKtraqIeJg%3D\"}]}"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "x-powered-by",
+              "value": "Express"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 3714,
+            "mimeType": "application/json"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 1888,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "104.21.13.102",
+        "startedDateTime": "2025-08-19T06:40:23.726Z",
+        "time": 719.1889999667183,
+        "timings": {
+          "blocked": 316.918999976933,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.601,
+          "wait": 397.9920000473857,
+          "receive": 3.6769999423995614,
+          "_blocked_queueing": 314.881999976933,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "7008292",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 140462
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 138168
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 659191
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "d.request",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 944676
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 945259
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 766790
+                },
+                {
+                  "functionName": "Pn",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1063250
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 2044835
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1146938
+                }
+              ],
+              "parent": {
+                "description": "await",
+                "callFrames": [
+                  {
+                    "functionName": "Ie",
+                    "scriptId": "172",
+                    "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                    "lineNumber": 1,
+                    "columnNumber": 180191
+                  },
+                  {
+                    "functionName": "Ue",
+                    "scriptId": "172",
+                    "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                    "lineNumber": 1,
+                    "columnNumber": 180345
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "172",
+                    "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                    "lineNumber": 1,
+                    "columnNumber": 200243
+                  },
+                  {
+                    "functionName": "Mr",
+                    "scriptId": "172",
+                    "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                    "lineNumber": 1,
+                    "columnNumber": 200337
+                  },
+                  {
+                    "functionName": "Fr",
+                    "scriptId": "172",
+                    "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                    "lineNumber": 1,
+                    "columnNumber": 200752
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "172",
+                    "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                    "lineNumber": 1,
+                    "columnNumber": 206191
+                  },
+                  {
+                    "functionName": "uu",
+                    "scriptId": "172",
+                    "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                    "lineNumber": 1,
+                    "columnNumber": 269836
+                  },
+                  {
+                    "functionName": "Te",
+                    "scriptId": "172",
+                    "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                    "lineNumber": 1,
+                    "columnNumber": 179323
+                  },
+                  {
+                    "functionName": "zr",
+                    "scriptId": "172",
+                    "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                    "lineNumber": 1,
+                    "columnNumber": 202044
+                  },
+                  {
+                    "functionName": "Wt",
+                    "scriptId": "172",
+                    "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                    "lineNumber": 1,
+                    "columnNumber": 186442
+                  },
+                  {
+                    "functionName": "Yt",
+                    "scriptId": "172",
+                    "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                    "lineNumber": 1,
+                    "columnNumber": 186226
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "POST",
+          "url": "https://quotes-for-it-api-qa.octallabs.com/v1/supplier/product/add",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "quotes-for-it-api-qa.octallabs.com"
+            },
+            {
+              "name": ":method",
+              "value": "POST"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/supplier/product/add"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9"
+            },
+            {
+              "name": "content-length",
+              "value": "1249"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            },
+            {
+              "name": "origin",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 1249,
+          "postData": {
+            "mimeType": "application/json",
+            "text": "{\"description\":\"dsfgbm,jk.ljhgfd\",\"totalQuantity\":\"\",\"allowCancellation\":true,\"images\":[{\"key\":\"1755088815575_23.png\",\"value\":\"supplier/products/1755088816897-35274b6c-50f6-4bdc-98ad-2803635eb8ba.png\"}],\"documents\":[{\"key\":\"zahidMern.pdf\",\"file\":\"supplier/files/1755088820918-4037ee91-3914-4f78-b0dd-15ed15d8332e.pdf\"}],\"file\":[{\"countryId\":\"66bc42616ff906272eca887b\",\"file\":\"supplier/files/1755088794226-3f8c05ae-1bf6-4ebc-969b-2c2277edf2f0.csv\",\"isFileChange\":false},{\"countryId\":\"66bc42616ff906272eca887d\",\"file\":\"supplier/files/1755088809258-8a1b7aa9-1ea2-4a4a-a5fa-3c924ac84df7.csv\",\"isFileChange\":false}],\"ranges_66bc42616ff906272eca887b\":{\"countryId\":\"66bc42616ff906272eca887b\",\"ranges\":[{\"startRange\":\"0\",\"endRange\":\"100\",\"price\":\"1000\"}]},\"ranges_66bc42616ff906272eca887d\":{\"countryId\":\"66bc42616ff906272eca887d\",\"ranges\":[{\"startRange\":\"0\",\"endRange\":\"1000\",\"price\":\"2000\"}]},\"productId\":\"6735f1d6e01569dd097f55b8\",\"category\":\"66bc40e399c2610be7e9ab0b\",\"subCategory\":\"6731c148c73be4fd5ab58ffa\",\"removedFilesArray\":\"\",\"priceRange\":[{\"countryId\":\"66bc42616ff906272eca887b\",\"ranges\":[{\"startRange\":\"0\",\"endRange\":\"100\",\"price\":\"1000\"}]},{\"countryId\":\"66bc42616ff906272eca887d\",\"ranges\":[{\"startRange\":\"0\",\"endRange\":\"1000\",\"price\":\"2000\"}]}]}"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "access-control-expose-headers",
+              "value": "x-access-token"
+            },
+            {
+              "name": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "9717a736da66b608-LHR"
+            },
+            {
+              "name": "content-encoding",
+              "value": "zstd"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "date",
+              "value": "Tue, 19 Aug 2025 06:39:20 GMT"
+            },
+            {
+              "name": "etag",
+              "value": "W/\"61-BtF67vXNA02m7Q76Diq7koZp4XA\""
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mG00o3cK7qOtl3SEF0j2QpQLZvZw8%2B4kaPvmyr3rl97gNnMKm5HENT2izbnoho7L7gIHNsqpM9n6XXZGz8bThIpnK4afLplmvBPvdlb7AnX6WCZdhfqI0XUojXV3kP3GHXM%3D\"}]}"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "x-powered-by",
+              "value": "Express"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 97,
+            "mimeType": "application/json"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 553,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "104.21.13.102",
+        "startedDateTime": "2025-08-19T06:40:33.546Z",
+        "time": 1189.3670000135899,
+        "timings": {
+          "blocked": 312.47199997401236,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.876,
+          "wait": 875.2870000537038,
+          "receive": 0.7319999858736992,
+          "_blocked_queueing": 311.6709999740124,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "7008292",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 140462
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 138168
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 659191
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "d.request",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 944676
+                },
+                {
+                  "functionName": "d.<computed>",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 945109
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 766790
+                },
+                {
+                  "functionName": "Rn",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1063205
+                },
+                {
+                  "functionName": "R",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934315
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934761
+                },
+                {
+                  "functionName": "rl",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 257022
+                },
+                {
+                  "functionName": "Eu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 277243
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 273834
+                },
+                {
+                  "functionName": "E",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 827683
+                },
+                {
+                  "functionName": "k",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 828217
+                }
+              ],
+              "parentId": {
+                "id": "124",
+                "debuggerId": "-8912186928817594647.-3880749588864603692"
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "GET",
+          "url": "https://quotes-for-it-api-qa.octallabs.com/v1/supplier/product?page=1&pageSize=10&status=&keyword=&category=&subCategory=&sortKey=createdAt&sortType=desc",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "quotes-for-it-api-qa.octallabs.com"
+            },
+            {
+              "name": ":method",
+              "value": "GET"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/supplier/product?page=1&pageSize=10&status=&keyword=&category=&subCategory=&sortKey=createdAt&sortType=desc"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9"
+            },
+            {
+              "name": "if-none-match",
+              "value": "W/\"2894-VuwQOvX5nBqptx7GATYrUbxZE6E\""
+            },
+            {
+              "name": "origin",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "page",
+              "value": "1"
+            },
+            {
+              "name": "pageSize",
+              "value": "10"
+            },
+            {
+              "name": "status",
+              "value": ""
+            },
+            {
+              "name": "keyword",
+              "value": ""
+            },
+            {
+              "name": "category",
+              "value": ""
+            },
+            {
+              "name": "subCategory",
+              "value": ""
+            },
+            {
+              "name": "sortKey",
+              "value": "createdAt"
+            },
+            {
+              "name": "sortType",
+              "value": "desc"
+            }
+          ],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 304,
+          "statusText": "",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "access-control-expose-headers",
+              "value": "x-access-token"
+            },
+            {
+              "name": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "9717a73eaaabb608-LHR"
+            },
+            {
+              "name": "date",
+              "value": "Tue, 19 Aug 2025 06:39:21 GMT"
+            },
+            {
+              "name": "etag",
+              "value": "W/\"2894-VuwQOvX5nBqptx7GATYrUbxZE6E\""
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=96yDv5oRMD6J7jxk50IAD7QklPXUbVtSRaNs%2BwpmpqiERDlkAdEDqy9l%2FZYPIBREKT2UklzRCSDIEdTIP4ct6U%2BxMDvia9Oc8wp6HuGHDv75fjqCWw7fJTFqBTUUXo3VPpQ%3D\"}]}"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "x-powered-by",
+              "value": "Express"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 10388,
+            "mimeType": "application/json"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": 0,
+          "_transferSize": 434,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "104.21.13.102",
+        "startedDateTime": "2025-08-19T06:40:34.796Z",
+        "time": 713.4020000230521,
+        "timings": {
+          "blocked": 316.4999999905005,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.5380000000000003,
+          "wait": 395.4930000360012,
+          "receive": 0.8709999965503812,
+          "_blocked_queueing": 312.2999999905005,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "7008292",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 140462
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 138168
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 659191
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "d.request",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 944676
+                },
+                {
+                  "functionName": "d.<computed>",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 945109
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 766790
+                },
+                {
+                  "functionName": "Rn",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1063205
+                },
+                {
+                  "functionName": "P",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934995
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934796
+                },
+                {
+                  "functionName": "rl",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 257022
+                },
+                {
+                  "functionName": "Eu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 277243
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 273834
+                },
+                {
+                  "functionName": "E",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 827683
+                },
+                {
+                  "functionName": "k",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 828217
+                }
+              ],
+              "parentId": {
+                "id": "124",
+                "debuggerId": "-8912186928817594647.-3880749588864603692"
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "GET",
+          "url": "https://quotes-for-it-api-qa.octallabs.com/v1/admin/sub-category/category-list",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "quotes-for-it-api-qa.octallabs.com"
+            },
+            {
+              "name": ":method",
+              "value": "GET"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/admin/sub-category/category-list"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9"
+            },
+            {
+              "name": "if-none-match",
+              "value": "W/\"dae-0MOaKT07g7prm8pHNzqASb+i1RI\""
+            },
+            {
+              "name": "origin",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 304,
+          "statusText": "",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "access-control-expose-headers",
+              "value": "x-access-token"
+            },
+            {
+              "name": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "9717a73eaaacb608-LHR"
+            },
+            {
+              "name": "date",
+              "value": "Tue, 19 Aug 2025 06:39:21 GMT"
+            },
+            {
+              "name": "etag",
+              "value": "W/\"dae-0MOaKT07g7prm8pHNzqASb+i1RI\""
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=PU5UAxkb64J1Lp2PzDAJDSWd8wVKeRgS5KSg5%2BglU30s2GfZwgduNFxLRx8JF4jIFTPnPos3nFIZsyZYFdnFVGR8c90kGazVnEqRH9e0BeyMUWQkRbMLVyco3p1M30YI%2Bh8%3D\"}]}"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "x-powered-by",
+              "value": "Express"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 3502,
+            "mimeType": "application/json"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": 0,
+          "_transferSize": 429,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "104.21.13.102",
+        "startedDateTime": "2025-08-19T06:40:34.797Z",
+        "time": 696.8310000374913,
+        "timings": {
+          "blocked": 316.0640000458509,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.351,
+          "wait": 379.7610000100061,
+          "receive": 0.6549999816343188,
+          "_blocked_queueing": 313.8820000458509,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "7008292",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 140462
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 138168
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "172",
+                "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                "lineNumber": 1,
+                "columnNumber": 659191
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "d.request",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 944676
+                },
+                {
+                  "functionName": "d.<computed>",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 945109
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 766790
+                },
+                {
+                  "functionName": "Rn",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1063205
+                },
+                {
+                  "functionName": "R",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934315
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 1934761
+                },
+                {
+                  "functionName": "rl",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 257022
+                },
+                {
+                  "functionName": "Eu",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 277243
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 273834
+                },
+                {
+                  "functionName": "E",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 827683
+                },
+                {
+                  "functionName": "k",
+                  "scriptId": "172",
+                  "url": "https://quotes-for-it-supplier-qa.vercel.app/static/js/main.281c4054.js",
+                  "lineNumber": 1,
+                  "columnNumber": 828217
+                }
+              ],
+              "parentId": {
+                "id": "128",
+                "debuggerId": "-8912186928817594647.-3880749588864603692"
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "GET",
+          "url": "https://quotes-for-it-api-qa.octallabs.com/v1/supplier/product?page=1&pageSize=10&status=&keyword=&category=&subCategory=&sortKey=createdAt&sortType=desc",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "quotes-for-it-api-qa.octallabs.com"
+            },
+            {
+              "name": ":method",
+              "value": "GET"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/supplier/product?page=1&pageSize=10&status=&keyword=&category=&subCategory=&sortKey=createdAt&sortType=desc"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "en-US,en;q=0.9"
+            },
+            {
+              "name": "if-none-match",
+              "value": "W/\"2894-VuwQOvX5nBqptx7GATYrUbxZE6E\""
+            },
+            {
+              "name": "origin",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://quotes-for-it-supplier-qa.vercel.app/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "cross-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "page",
+              "value": "1"
+            },
+            {
+              "name": "pageSize",
+              "value": "10"
+            },
+            {
+              "name": "status",
+              "value": ""
+            },
+            {
+              "name": "keyword",
+              "value": ""
+            },
+            {
+              "name": "category",
+              "value": ""
+            },
+            {
+              "name": "subCategory",
+              "value": ""
+            },
+            {
+              "name": "sortKey",
+              "value": "createdAt"
+            },
+            {
+              "name": "sortType",
+              "value": "desc"
+            }
+          ],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 304,
+          "statusText": "",
+          "httpVersion": "h3",
+          "headers": [
+            {
+              "name": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "name": "access-control-expose-headers",
+              "value": "x-access-token"
+            },
+            {
+              "name": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "name": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "name": "cf-ray",
+              "value": "9717a7412ab4b608-LHR"
+            },
+            {
+              "name": "date",
+              "value": "Tue, 19 Aug 2025 06:39:22 GMT"
+            },
+            {
+              "name": "etag",
+              "value": "W/\"2894-VuwQOvX5nBqptx7GATYrUbxZE6E\""
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Sb3zKEWrZyOU3%2B3jKp3H1klxMVJIElve8hs5zlGeWp61HxWmUOqFTpBGkmK%2F1%2BQT%2Bbon6QLhL2CC8EIYL5%2BDtaqn9rvyCVTGpuZ82TiNAiKg0Nk0fwnNypdAJGWFQg6emBo%3D\"}]}"
+            },
+            {
+              "name": "server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "x-powered-by",
+              "value": "Express"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 10388,
+            "mimeType": "application/json"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": 0,
+          "_transferSize": 435,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "104.21.13.102",
+        "startedDateTime": "2025-08-19T06:40:35.293Z",
+        "time": 711.6529999766499,
+        "timings": {
+          "blocked": 216.81499995730073,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.3640000000000043,
+          "wait": 493.2889999601543,
+          "receive": 1.1850000591948628,
+          "_blocked_queueing": 0.9269999573007226,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      }
+    ]
+  }
+}
